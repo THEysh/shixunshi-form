@@ -34,6 +34,7 @@ npm install --registry=https://registry.npmmirror.com
 - 也可以 `npx skills add THEysh/shixunshi-form -g -y -a amp`（会装到 `~/.agents/skills/shixunshi-form`，装完仍需进该目录 `npm install`）。
 - 装了 **find-skills** 之类的技能发现工具后，直接对 Agent 说“安装 shixunshi-form 这个 skill”，它会去 skills.sh 搜索并按名字找到本仓库安装（`npx skills find shixunshi-form`）。
 - 已在 skills.sh 有收录页：[THEysh/shixunshi-form](https://www.skills.sh/theysh/shixunshi-form/shixunshi-form)（安装审计：Snyk 为 Warn——仅提示读取表单列表可能带来间接注入风险、仓库来源未验证；Socket 与 Gen Agent Trust Hub 为 Pass）。
+- 国内 SkillHub（腾讯）也已发布：[实训室使用记录自动填报](https://skillhub.cn/skills/user_96fe978b/shixunshi-form)（可用 `skillhub install @user_96fe978b/shixunshi-form` 或按页面的 AI 安装提示安装）。
 - 不用命令行：下载仓库 zip，解压到 `%USERPROFILE%\.agents\skills\shixunshi-form`，再在该目录 `npm install`。
 - 国内镜像（Gitee）：暂未开通，开通后会在这里补链接；当前请使用 GitHub 源（npm 依赖已用 npmmirror）。
 
