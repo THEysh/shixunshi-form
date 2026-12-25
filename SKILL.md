@@ -1,5 +1,12 @@
 ---
 name: shixunshi-form
+slug: shixunshi-form
+displayName: 实训室使用记录自动填报
+version: 1.0.0
+summary: 按教师工号从超星课表生成并填写 WPS《实训室使用记录》表单（可指定周次、自动查重、确认后提交）。
+license: MIT
+homepage: https://github.com/theysh/shixunshi-form
+tags: [实训室, 超星, 学习通, 课表, WPS, 表单, 教师, 自动化]
 description: shixunshi-form：按教师工号从超星课表自动填写 WPS《实训室使用记录》表单（可指定周次，默认第1-16周；只填线下课程；先查重、用户确认后再提交）。当用户说“shixunshi-form”“实训室使用记录”“实训室填报”“用超星课表填表”“填实训室表单”，或给出教师工号并要求填写/补填实训室使用记录时使用。关键词：超星、学习通、课表、WPS、表单、实训室、教师、工号、周次。
 ---
 
