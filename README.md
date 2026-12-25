@@ -19,19 +19,19 @@
 
 ## 安装
 
-代码托管在 **Gitee（码云）**：<https://gitee.com/theysh/shixunshi-form>
+仓库：<https://github.com/THEysh/shixunshi-form>
 
 把仓库克隆到 Agent 的全局技能目录（Windows）：
 
 ```powershell
-git clone https://gitee.com/theysh/shixunshi-form.git "$env:USERPROFILE\.agents\skills\shixunshi-form"
+git clone https://github.com/THEysh/shixunshi-form.git "$env:USERPROFILE\.agents\skills\shixunshi-form"
 cd "$env:USERPROFILE\.agents\skills\shixunshi-form"
 npm install --registry=https://registry.npmmirror.com
 ```
 
-- 也可以 `npx skills add https://gitee.com/theysh/shixunshi-form -g -y -a amp`（会装到 `~/.agents/skills/shixunshi-form`，装完仍需进该目录 `npm install`）。
+- 也可以 `npx skills add THEysh/shixunshi-form -g -y -a amp`（会装到 `~/.agents/skills/shixunshi-form`，装完仍需进该目录 `npm install`）。
 - 不用命令行：下载仓库 zip，解压到 `%USERPROFILE%\.agents\skills\shixunshi-form`，再在该目录 `npm install`。
-- GitHub 镜像（海外用户 / skills.sh 收录用）：<https://github.com/THEysh/shixunshi-form>
+- 国内镜像（Gitee）：暂未开通，开通后会在这里补链接；当前请使用 GitHub 源（npm 依赖已用 npmmirror）。
 
 装好后 Agent 的技能列表里会出现 `shixunshi-form`（必要时重开会话/刷新）。之后直接对 Agent 说名字或描述任务即可：
 
@@ -85,4 +85,3 @@ node "$S\submit.js" --teacher 20240021                  # 逐条提交（可续�
 ## 许可
 
 MIT © 2026 THEysh
-

@@ -7,9 +7,9 @@
   "author": "THEysh",
   "repository": {
     "type": "git",
-    "url": "https://gitee.com/theysh/shixunshi-form.git"
+    "url": "https://github.com/THEysh/shixunshi-form.git"
   },
-  "homepage": "https://gitee.com/theysh/shixunshi-form",
+  "homepage": "https://github.com/THEysh/shixunshi-form",
   "dependencies": {
     "playwright-core": "^1.58.2"
   }
