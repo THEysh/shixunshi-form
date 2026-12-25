@@ -5,6 +5,7 @@
   "description": "Agent skill: fill WPS 《实训室使用记录》 from Chaoxing timetable by teacher number",
   "license": "MIT",
   "author": "THEysh",
+  "keywords": ["agent-skills", "claude-code", "chaoxing", "wps", "shixunshi-form", "实训室", "超星", "课表"],
   "repository": {
     "type": "git",
     "url": "https://github.com/THEysh/shixunshi-form.git"
