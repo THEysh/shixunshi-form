@@ -1,0 +1,16 @@
+{
+  "name": "shixunshi-form",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Agent skill: fill WPS 《实训室使用记录》 from Chaoxing timetable by teacher number",
+  "license": "MIT",
+  "author": "THEysh",
+  "repository": {
+    "type": "git",
+    "url": "https://gitee.com/theysh/shixunshi-form.git"
+  },
+  "homepage": "https://gitee.com/theysh/shixunshi-form",
+  "dependencies": {
+    "playwright-core": "^1.58.2"
+  }
+}
